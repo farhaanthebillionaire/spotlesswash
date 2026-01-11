@@ -1,0 +1,453 @@
+/* Admin Page Styles */
+.admin-page {
+    background-color: #f8f9fa;
+    /* Light background */
+    min-height: 100vh;
+    padding-bottom: 2rem;
+}
+
+.a-header {
+    background-color: #d946ef;
+    /* Magenta Header */
+    color: white;
+    padding: 1rem 0;
+}
+
+.a-header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.a-header-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.a-logo-box {
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    /* Placeholder for logo */
+    border-radius: 4px;
+}
+
+.a-page-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.a-page-subtitle {
+    font-size: 0.75rem;
+    opacity: 0.9;
+}
+
+.a-logout-btn {
+    background: none;
+    border: none;
+    color: white;
+    opacity: 0.9;
+    cursor: pointer;
+}
+
+.a-content {
+    padding-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Stats Row */
+.stats-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .stats-row {
+        grid-template-columns: 1fr;
+        /* Stack cards on mobile */
+        gap: 1rem;
+    }
+
+    .revenue-grid {
+        display: flex;
+        overflow-x: auto;
+        padding-bottom: 0.5rem;
+        /* Space for scrollbar if any */
+        scroll-snap-type: x mandatory;
+        gap: 1rem;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .rev-card {
+        min-width: 250px;
+        /* Fixed width for scrolling cards */
+        scroll-snap-align: start;
+        flex-shrink: 0;
+    }
+
+    .a-content {
+        padding-top: 1rem;
+        gap: 1.5rem;
+    }
+
+    .a-header-content {
+        padding: 0 1rem;
+    }
+
+    /* Vendor Row Mobile */
+    .vendor-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .v-row-left {
+        width: 100%;
+    }
+
+    .v-row-info {
+        flex: 1;
+    }
+
+    .v-row-actions {
+        width: 100%;
+        justify-content: flex-end;
+        border-top: 1px solid #f3f4f6;
+        padding-top: 0.75rem;
+    }
+
+    /* Recent Orders Mobile */
+    .recent-order-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+
+    .ro-financials {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .ro-status {
+        align-self: flex-end;
+    }
+}
+
+.stat-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e5e7eb;
+}
+
+.stat-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-label {
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin-bottom: 0.5rem;
+}
+
+.stat-value {
+    font-size: 1.875rem;
+    font-weight: 700;
+    color: #111827;
+    line-height: 1;
+    margin-bottom: 0.25rem;
+}
+
+.stat-sub {
+    font-size: 0.75rem;
+    color: #10b981;
+    /* Default success green */
+}
+
+.stat-icon-box {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.stat-icon-box.purple {
+    background-color: #f3e8ff;
+    color: #9333ea;
+}
+
+.stat-icon-box.blue {
+    background-color: #dbeafe;
+    color: #2563eb;
+}
+
+.stat-icon-box.green {
+    background-color: #d1fae5;
+    color: #059669;
+}
+
+.stat-icon-box.orange {
+    background-color: #ffedd5;
+    color: #ea580c;
+}
+
+
+/* Section Titles */
+.section-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 1rem;
+}
+
+.section-container {
+    background: white;
+    border-radius: 16px;
+    padding: 1.5rem;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* Revenue Breakdown */
+.revenue-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+
+.rev-card {
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+
+.rev-card.purple-bg {
+    background-color: #f3e8ff;
+    border: 1px solid #e9d5ff;
+}
+
+.rev-card.blue-bg {
+    background-color: #eff6ff;
+    border: 1px solid #dbeafe;
+}
+
+.rev-card.green-bg {
+    background-color: #f0fdf4;
+    border: 1px solid #dcfce7;
+}
+
+.rev-label {
+    font-size: 0.875rem;
+    color: #4b5563;
+    margin-bottom: 0.5rem;
+}
+
+.rev-amount {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 0.25rem;
+}
+
+.rev-desc {
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+
+/* Vendor Management */
+.tabs-container {
+    background: #f3f4f6;
+    padding: 4px;
+    border-radius: 9999px;
+    display: inline-flex;
+    margin-bottom: 1.5rem;
+    width: 100%;
+}
+
+.tab {
+    flex: 1;
+    padding: 8px 16px;
+    border-radius: 9999px;
+    border: none;
+    background: transparent;
+    color: #6b7280;
+    font-weight: 500;
+    font-size: 0.875rem;
+    cursor: pointer;
+}
+
+.tab.active {
+    background: white;
+    color: #111827;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.vendor-list-refined {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.vendor-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.v-row-left {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.v-row-img {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.v-row-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.v-row-name {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin: 0;
+    color: #111827;
+}
+
+.v-row-loc {
+    font-size: 0.75rem;
+    color: #6b7280;
+    margin-bottom: 4px;
+}
+
+.v-row-meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.75rem;
+    color: #4b5563;
+}
+
+.v-badge {
+    background: #f3f4f6;
+    padding: 2px 6px;
+    border-radius: 4px;
+    border: 1px solid #e5e7eb;
+    font-size: 0.7rem;
+}
+
+.v-rating {
+    font-weight: 600;
+    color: #111827;
+}
+
+.v-row-actions {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.btn-outline {
+    padding: 6px 12px;
+    border: 1px solid #e5e7eb;
+    background: white;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #374151;
+    cursor: pointer;
+}
+
+.btn-text-danger {
+    padding: 6px 12px;
+    border: none;
+    background: none;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #ef4444;
+    /* Red */
+    cursor: pointer;
+}
+
+
+/* Recent Orders */
+.recent-orders-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.recent-order-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* Center vertically */
+    padding: 1rem 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.recent-order-row:last-child {
+    border-bottom: none;
+}
+
+.ro-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.ro-header {
+    font-size: 0.8rem;
+    color: #111827;
+    font-weight: 600;
+}
+
+.ro-sub {
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+.ro-financials {
+    display: flex;
+    gap: 1rem;
+    font-size: 0.75rem;
+    color: #374151;
+    margin-top: 4px;
+}
+
+.platform-tag {
+    background: #d1fae5;
+    color: #065f46;
+    padding: 0 4px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.status-badge.success {
+    background: #22c55e;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-size: 0.7rem;
+    font-weight: 500;
+    text-transform: capitalize;
+}
